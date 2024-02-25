@@ -26,7 +26,7 @@ The programs layout is very simple:
 ODM is designed to be used as a floating, vertical window.  
 Anyhow, you can maximize the window, if you want to.  
 
-## Add a new person
+## Adding a person
 Switch to the **Person** tab and click on `Add` at the bottom.  
 This will open a new window:  
 ![Screenshot Person Edit Dialog](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/48e21054-1e90-4b6f-adca-2579f23ed7a3)
@@ -52,11 +52,28 @@ This switch is specifically interesting for the **Derivates** feature, explained
 ![Screenshot Person Edit Dialog_Demo Values](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/8efdb11f-2aaf-4ee0-81aa-b2f2c17f92ff)
 
 After entering the information, you need to click on `Save` at the bottom, which will close the window.  
-You should now see your newly created person in the table.  
 > [!CAUTION]
 > If you click on `Abort` or close the window, your changes will be gone!  
 
-# Saving the file
+You should now see your newly created person in the table:  
+![Screenshot Person Tab_Demo Values](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/151cc406-8347-43ef-a9b7-5a08f8386c7d)
+
+The green, downward facing arrow next to `name` indicates that the table is sorted by name in alphabetical order.  
+Clicking on `name` will reverse the order.  
+Moreover, you can click on any other category to change the sorting.  
+
+Clicking on an entry once will select the entry.  
+Furthermore, only one entry can be selected at a time.  
+While an entry is selected, the button `Edit`, `Duplicate`, and `Delete` buttons on the bottom will become active.  
+Clicking on `Edit` will open the same window as before with the stored values.  
+`Duplicate` and `Delete` should be pretty self-explanatory.  
+
+Double clicking on an entry will open it like the `Edit` button does.  
+
+## Adding an Address
+*Work in progress...*
+
+## Saving the file
 
 # Derivates [Advanced]
 
