@@ -35,7 +35,7 @@ This will open a new window:
 > Scroll down to see all the fields.  
 
 Here you can enter details for the person.  
-The `Entry Name`, `Note`, and `Derivates` fields exist for the Person, Address, and Organization entries.  
+The `Entry Name`, `Note`, and `Derivatives` fields exist for the Person, Address, and Organization entries.  
 You will recognize them later.  
 Everything between the `Name` and `Note` field is specific to the Person.  
 
@@ -47,20 +47,25 @@ The switch to the right of the fields allows you to enable or disable the specif
 If it is enabled, you can add a text into the field.  
 Clicking into a disabled field will automatically enable it.  
 Disabling the switch will delete all the contents from the field.  
-This switch is specifically interesting for the **Derivates** feature, explained later.
+This switch is specifically interesting for the **Derivatives** feature, explained later.
 
 ![Screenshot Person Edit Dialog_Demo Values](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/8efdb11f-2aaf-4ee0-81aa-b2f2c17f92ff)
 
 After entering the information, you need to click on `Save` at the bottom, which will close the window.  
+> [!TIP]
+> The `*` at the start of the window title indicates that there are unsaved changes.
+
 > [!CAUTION]
 > If you click on `Abort` or close the window, your changes will be gone!  
 
 You should now see your newly created person in the table:  
 ![Screenshot Person Tab_Demo Values](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/151cc406-8347-43ef-a9b7-5a08f8386c7d)
 
-The green, downward facing arrow next to `name` indicates that the table is sorted by name in alphabetical order.  
+The green, downward facing arrow next to `name` indicates that the table is sorted by `name` in alphabetical order.  
 Clicking on `name` will reverse the order.  
 Moreover, you can click on any other category to change the sorting.  
+
+The `null` entry indicates that the field is empty.  
 
 Clicking on an entry once will select the entry.  
 Furthermore, only one entry can be selected at a time.  
@@ -71,11 +76,131 @@ Clicking on `Edit` will open the same window as before with the stored values.
 Double clicking on an entry will open it like the `Edit` button does.  
 
 ## Adding an Address
-*Work in progress...*
+Now, switch to the `Address` tab and click on the `Add` button at the bottom, to add a new Address.  
+This will open a new window which should already look very familiar.  
+![Screenshot Address Edit Dialog](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/ef91e7cd-658a-416b-96b0-18e45d80b356)
+
+The biggest difference here is the `Other` field:  
+![Screenshot Address Edit Dialog_Other](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/2f5d8e6f-49e1-4de6-9564-2a82834f55af)
+
+Clicking on `Add` will add a new other field, so you can add additional details to an address.  
+Disabling a field using the switch will delete the field altogether.  
+> [!IMPORTANT]
+> Currently, it isn't possible to search for a value stored in a `Other` field.  
+
+Let's create our first Address:  
+![Screenshot Address Edit Dialog_Demo Values](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/44764b06-5ca7-4873-b616-976c4145ffd2)
+
+Click on save to add the new address.  
+
+## Adding a Organization
+Switch to the `Organization` tab.  
+To create a new organization, click on the `Add` button on the bottom.  
+Again, a new window opens:  
+![Screenshot Organization Edit Dialog](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/ca8c924c-8b13-4300-8246-18f9bc69774b)
+
+Most of the fields should look familiar.  
+The only big difference is the `Connections` field.  
+This one is later used to create the links between a organization, person, and address.  
+At the moment, you cannot create a new connection, because the organization has not been created yet.  
+> [!IMPORTANT]
+> `Connections` can only be added to an already existing organization.  
+> To do that, first save the organization and then open it again, to be able to add a new connection.  
+> Same applies to the `Derivatives`, which cannot be added on a not yet saved organization, person, or address, too.
+
+Knowing this, we will first enter all the other details:  
+![Screenshot Organization Edit Dialog_Demo Values_1](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/d04d0b23-b89a-4d22-a910-da0c4459b59a)
+
+Now, click on `Save` and then open the newly created organization again by double clicking the entry.  
+This time, we can click on `Add` in the `Connections` field to create a new connection.  
+A new window opens looking like this:  
+![Screenshot Connection Dialog](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/de85f90e-14d6-4574-bac8-9516ee8a1599)
+
+It is prefilled with the first option.  
+Nevertheless, you can use the drop-down menu to select a different combination.  
+Though, in this case we only have one address and one person and therefore no other choice.  
+Click on `Save` to add the new connection.  
+> [!IMPORTANT]
+> Every connection must be unique.  
+> Therefore, the program will not let you create an already existing combination again.  
+> In this case, the information field will turn red and show an error.  
+
+So far, you have created a connection between a organization, a person, and an address.  
 
 ## Saving the file
+One important thing we need to do next, is saving the file.  
+You can either use the `File` button found in the menubar on top or simply press `CTRL+S`.  
+This will open a dialog window asking you for a place and name to store the file.  
+> [!WARNING]
+> The program will **not** automatically save the changes you did to the file on the disk.  
+> It only works on a copy stored in the temporary memory.  
+> Therefore, every change gets deleted after closing the program or when opening another file.  
+> It is therefore crucial, that you always manually save the file before closing the program or opening another file!
 
-# Derivates [Advanced]
+> [!TIP]
+> If you have a file opened, that has been stored on the disk before, you can see the date and time when it has been saved the last time in the statusbar under `Saved`.  
+
+## Search
+Switch to the `Search` tab to perform any kind of search.  
+The top part of the screen lets you set search parameters and settings, while the lower part shows the results:  
+![Search Tab Explanation](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/128999e7-9b44-4074-9d0e-f8839a6fc30a)
+
+> [!TIP]
+> The divider can be adjusted by dragging with the mouse.
+
+> [!TIP]
+> Double clicking the divider will set it back to the default position.
+
+### Search Parameters
+The upper half of the tab lets you set different search parameters.  
+First, you can enter a text which should be searched for.  
+> [!IMPORTANT]
+> The text entered is case sensitive.  
+
+> [!TIP]
+> You don't need to press the `Enter` key or something else.  
+> The results update automatically while you type or make any other changes.  
+
+The `Search in Organization properties`, `Search in Person properties`, and `Search in Address properties` fields let you specify in which columns the text should be looked for.  
+The `Select All`, `Unselect All`, and `Invert Selection` buttons can help you narrow your search down quicker.  
+
+For example if you want to look for organization with 'My' in the name, but 'My' in other columns should be ignored, you do the following:  
+1) Enter `My` in the search field on the top.  
+1) In the `Search in Organization properties` field click on the `name` toggle to disable it (for now).  
+1) Click on `Invert Selection` so that `name` in the organization field is the only active field.  
+You should now only see the `MyShop` result (that's the only one existing right now, but you get the point).  
+
+Apart from that, there are three more fields called `Search in Organization`, `Search in Person`, and `Search in Address`.  
+These options allow you to filter for connection requirements.  
+These can be applied standalone or on top of the text search explained before.  
+Additionally, you can use all of the filters at once (though that wouldn't make much sense).  
+
+For example if you want to search for all organizations that use your `Empire State Building` address, select `Empire State Building` in the `Search in Address` field.  
+You should now see your `MyShop` organization, as this one is connected with the `Empire State Building` address.  
+Furthermore, you can also see the persons that are connected to the 'Empire State Building' address.  
+To see those results, we need to talk a bit more about the lower part of the screen in the next section.  
+
+> [!TIP]
+> The two buttons `Reload Results` and `Reset Search` at the bottom of the search parameters let you either reload the results according to your search parameters or reset all of the search parameters.  
+> The reload button might help if you're missing a specific result in the list.  
+> In very rare occasion it can happen, that a newly created entry doesn't show up in the search results.  
+> The `Reload Results` will help in these rare scenarios.  
+> Additionally, please create an issue so the bug can be investigated.  
+
+### Search Results
+On the lower part of the screen are the search results.  
+Without any search parameters, all of the entries will be shown.  
+> [!NOTE]
+> The results show all entries, even `Derivatives`.  
+> This way, you can directly find and open a specific derivative without going through all the parents.
+
+The `Organization`, `Person`, and `Address` buttons will let you change between the different tables.  
+> [!IMPORTANT]
+> The results are not all shown in one table.  
+> They're separated into the `Organization`, `Person`, and `Address` tables respectively.  
+
+# Derivatives [Advanced]
+*Work in progress...*
 
 # Keyboard Navigation [Advanced]
 
