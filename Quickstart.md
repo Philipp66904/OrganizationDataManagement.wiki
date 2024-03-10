@@ -297,5 +297,51 @@ This way you, can get to your derivative faster without stepping through all the
 > For example, if you search for the postalcode `10001`, only the parent entry will appear, as this is the only entry where you can change the value if you want to, as the derivatives are updated automatically.  
 
 # Keyboard Navigation [Advanced]
+Most of the day to day activities can be controlled by only using the keyboard.  
 
-# Change Language
+## Supported Keys
+The following keys can be used *(not a complete list of all actions)*:  
+- `ESC` - close the current window (often needs to be pressed twice to confirm)  
+- `RETURN` - presses the currently focused button; in case of a text field the `Save` button will be highlighted; opens a table entry  
+- `TAB` or `RIGHT Arrow` - Move focus to the next element  
+- `BACKTAB` (== `SHIFT` + `TAB`) or `LEFT Arrow` - Move focus to the element before  
+- `UP Arrow` - Move focus to the element to the top  
+- `DOWN Arrow` - Move focus to the element to the bottom  
+
+> [!TIP]
+> Additional global key combinations can be found under `Help` -> `About` in the programs menu  
+
+> [!NOTE]
+> When a disabled element is selected, it will automatically pass the focus on to the next element in the same direction.  
+
+### Additional or overwritten keys for tables
+- `CTRL` + `A` - Add new entry  
+- `CTRL` + `D` - Duplicate selected entry  
+- `BACKSPACE` - Delete selected entry  
+- `HOME` - Go to the top  
+- `END` - Go to the end  
+- `ESC` - Move focus out of table  
+- `LEFT Arrow` - move focus to the element on top of the table  
+- `RIGHT Arrow` - move focus to the element underneath the table  
+
+## Focus
+Only the element that has the focus will accept the key events (apart from global key combinations, they will always work unless conflicting with local key combinations).  
+By using the mouse and clicking on an element, it will get the focus automatically.  
+
+> [!TIP]
+> When the focus gets lost, just click on an element to manually set the focus to it.  
+
+When an element has focus, it will have a special color fade to it at the upper and lower edge:  
+![Button Focus](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/8bf478ef-3468-4d9a-a518-a84e9b784367)
+
+The `Edit` button is focused in this example, while the `Duplicate` button is not.  
+
+> [!NOTE]
+> Only one element can have the focus at a time.  
+
+> [!TIP]
+> The windows already preselect the focus on the most likely option the user will do.  
+> (e.g. focusing `Proceed` instead of `Abort` on an action)  
+
+# Change Language  
+*work in progress...*  
