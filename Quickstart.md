@@ -41,7 +41,7 @@ Everything between the `Name` and `Note` field is specific to the Person.
 
 The only required input (same applies to Address and Organization) is the `Entry Name` (just called `Name` in Address and Organization).  
 Multiple entries can have the same name, but this isn't recommended.  
-If you really need to, you can add a Note to differentiate between the entries.  
+If you really need to, you can add a Note to differentiate between the entries, in this case.  
 
 The switch to the right of the fields allows you to enable or disable the specific field.
 If it is enabled, you can add a text into the field.  
@@ -69,7 +69,7 @@ The `null` entry indicates that the field is empty.
 
 Clicking on an entry once will select the entry.  
 Furthermore, only one entry can be selected at a time.  
-While an entry is selected, the button `Edit`, `Duplicate`, and `Delete` buttons on the bottom will become active.  
+While an entry is selected, the button `Edit`, `Duplicate`, and `Delete` on the bottom will become active.  
 Clicking on `Edit` will open the same window as before with the stored values.  
 `Duplicate` and `Delete` should be pretty self-explanatory.  
 
@@ -102,7 +102,7 @@ Again, a new window opens:
 Most of the fields should look familiar.  
 The only big difference is the `Connections` field.  
 This one is later used to create the links between a organization, person, and address.  
-At the moment, you cannot create a new connection, because the organization has not been created yet.  
+At the moment, you cannot create a new connection, because the organization has not yet been created.  
 > [!IMPORTANT]
 > `Connections` can only be added to an already existing organization.  
 > To do that, first save the organization and then open it again, to be able to add a new connection.  
@@ -125,12 +125,19 @@ Click on `Save` to add the new connection.
 > Therefore, the program will not let you create an already existing combination again.  
 > In this case, the information field will turn red and show an error.  
 
+> [!IMPORTANT]
+> Connections are independent from the `Save` or `Abort` actions of the entry!  
+> This means, that adding, modifying, or deleting a `Connection` will be applied, no matter if you save the `Organization` or not!  
+> *[Same applies to derivatives]*
+
 So far, you have created a connection between a organization, a person, and an address.  
 
 ## Saving the file
 One important thing we need to do next, is saving the file.  
 You can either use the `File` button found in the menubar on top or simply press `CTRL+S`.  
-This will open a dialog window asking you for a place and name to store the file.  
+This will open a dialog window asking you for a place and name to store the file, if you haven't saved it yet.  
+Otherwise it will overwrite the file with the new data.  
+
 > [!WARNING]
 > The program will **not** automatically save the changes you did to the file on the disk.  
 > It only works on a copy stored in the temporary memory.  
@@ -139,6 +146,7 @@ This will open a dialog window asking you for a place and name to store the file
 
 > [!TIP]
 > If you have a file opened, that has been stored on the disk before, you can see the date and time when it has been saved the last time in the statusbar under `Saved`.  
+> Right next to it, under `Created`, you can find the first time the file was saved.  
 
 ## Search
 Switch to the `Search` tab to perform any kind of search.  
@@ -194,13 +202,99 @@ Without any search parameters, all of the entries will be shown.
 > The results show all entries, even `Derivatives`.  
 > This way, you can directly find and open a specific derivative without going through all the parents.
 
-The `Organization`, `Person`, and `Address` buttons will let you change between the different tables.  
+The `Organization`, `Person`, and `Address` buttons will let you switch between the different tables.  
 > [!IMPORTANT]
 > The results are not all shown in one table.  
 > They're separated into the `Organization`, `Person`, and `Address` tables respectively.  
 
 # Derivatives [Advanced]
-*Work in progress...*
+At the bottom of every `Organization`, `Person`, and `Address` edit dialog is a `Derivatives` field.  
+Here, you can create a new derivative of an already existing entry, by clicking on `Add`.  
+This will open a new window with the exact same features as the original entry.  
+
+> [!TIP]
+> You can create as much derivatives of the same parent or in a chain as you want.  
+> There is no limit.  
+
+> [!IMPORTANT]
+> Derivatives are **not** shown in the main window's tables.  
+> You can only find them either in the settings or the derivatives field of the parent's entry.  
+
+The feature helps you organize similar entries in an efficient way without entering redundant data.  
+Additionally, changes in the parent automatically affect all derivatives.  
+But the best way to learn the possibilities is by going through an example:  
+
+Switch to the `Address` tab and open the `Empire State Building` entry.  
+![Screenshot Address Edit Dialog_Derivatives](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/4f4f2574-757e-4f81-8b93-18a6bb5a551a)
+
+Scroll to the bottom and take a look at the `Other` entry we did earlier: `Room: 8002`  
+Imagine we now have two different rooms at the same address, that we want to connect with organizations and persons.  
+One option would be to duplicate the existing entry and just modify the `Other` entry.  
+But as we want to reduce redundant data, we're using derivatives instead.  
+
+First, remove the `Other` entry with the room number from the current entry by disabling the switch.  
+The `Other` list is empty now.  
+After that, you save the entry and open it again.  
+
+> [!IMPORTANT]
+> Derivatives always use the last saved state of their parent as a base.  
+> Therefore, changes that have not yet been saved will not be reflected in the derivatives window, before you save them!  
+
+Now you click on `Add` in the `Derivatives` field.  
+This opens a new `Address` window prefilled with the parent's values:  
+![Screenshot Address Edit Dialog_DerivativesChild](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/4a4dbd2e-1d16-4956-9e46-edea6e5ecf14)
+
+As always, you need to provide a name for the entry.  
+We call it `Empire State Building` and write `Room 8002` into the `Notes` section to make it easier to differentiate and find in future selections.  
+![Screenshot Address Edit Dialog_DerivativesChild_2](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/c0f124bc-3e49-4100-8416-5255cd9b3abe)
+
+The switch next to each field now has an additional meaning.  
+Disabling it will not delete the value, but derive it from the parent (and the parent's parent and so on, if that's the case).  
+If the parent's value isn't set, the derivatives value will be empty as well.  
+On the other hand, enabling the switch will allow you to overwrite the parent's value.  
+It is prefilled with the derived value, but it can bet set to any value (including left empty).  
+
+> [!NOTE]
+> As long as the switch is disabled, the value will always be derived.   
+> If the parent's value changes, the update is automatically reflected in every child.  
+
+> [!TIP]
+> Derivatives work in a tree structure.  
+> The best way to use them is by refining your entries further with every step (e.g. by adding a room number in a derivative instead of removing one).  
+
+To finish this derivative, we add the room number to the `Other` field:  
+![Screenshot Address Edit Dialog_DerivativesChild_3](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/9acba961-6259-4af0-859c-334b1bf0b198)
+
+Now click on `Save` to save the changes and close the window.  
+
+> [!IMPORTANT]
+> Every derivative is handled on it's own.  
+> This means, that saving a derivative and clicking on `Abort` in the associated parent right after will still apply the derivative's changes!  
+> *[Same applies to connections in the `Organization` dialog]*
+
+You're now back in the parent entry.  
+Now, we duplicate the derivative value, that we just created, by selecting it and clicking on `Duplicate`.  
+Double click the copied entry (has a `- Copy` suffix) to open it.  
+Change both the `Note` and `Other 1` field to `Room 8001`.  
+Click on save to apply the changes.  
+
+To sum it up, we created two new derivatives that derive from the `Empire State Building` entry.  
+Each derivative reflects a different room number, so you can have multiple room numbers at the same address without inputting the same address over and over again.  
+Additionally, changes in the parent are automatically reflected in the child entries (as long as they are not overwritten by the child).  
+Of course, This feature enables many things, but don't overdo it.  
+
+> [!NOTE]
+> Derivatives can be used for connections just like normal entries.  
+
+## Derivatives in Search
+Derivatives show up in the search like normal entries.  
+This way you, can get to your derivative faster without stepping through all the parents.  
+
+> [!IMPORTANT]
+> Derived fields are shown as `null` in the search results for derivatives.  
+> This is to improve the performance when using a lot of entries.  
+> Nevertheless, it has the benefit of only seeing the root of each value in your search.  
+> For example, if you search for the postalcode `10001`, only the parent entry will appear, as this is the only entry where you can change the value if you want to, as the derivatives are updated automatically.  
 
 # Keyboard Navigation [Advanced]
 
