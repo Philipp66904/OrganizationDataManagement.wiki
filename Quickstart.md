@@ -309,7 +309,7 @@ The following keys can be used *(not a complete list of all actions)*:
 - `DOWN Arrow` - Move focus to the element to the bottom  
 
 > [!TIP]
-> Additional global key combinations can be found under `Help` -> `About` in the programs menu  
+> Additional global key combinations (platform dependent) can be found under `Help` -> `About` in the program's menu.  
 
 > [!NOTE]
 > When a disabled element is selected, it will automatically pass the focus on to the next element in the same direction.  
