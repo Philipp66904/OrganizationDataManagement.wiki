@@ -345,3 +345,6 @@ The `Edit` button is focused in this example, while the `Duplicate` button is no
 
 # Change Language  
 *work in progress...*  
+
+# Deinstall Program  
+*work in progress...*  
