@@ -8,7 +8,7 @@
 Double click on `OrganizationDataMangement.exe` or execute `python main.py`, depending on your type of installation, to start the application the first time.  
 It will automatically open a new file so you can hop right in.  
 It should look something like this:  
-<img src="https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/ae6dd927-e0a3-4206-a2e0-288fc8e67c85" width="201" height="316" />
+![Screenshot Search Tab](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/cdf95eb9-0068-4624-a957-1a3b3b2f539e)
 
 # Example
 This example will run you through the steps to create a new person, address, and organization and how to connect them in the end.  
@@ -138,11 +138,19 @@ You can either use the `File` button found in the menubar on top or simply press
 This will open a dialog window asking you for a place and name to store the file, if you haven't saved it yet.  
 Otherwise it will overwrite the file with the new data.  
 
+> [!TIP]
+> If you're closing a file that has been stored before, it is possible to enable the `Autosave on Close` feature (enabled by default).  
+> When you're trying to close a file or open another one, you can activate the feature, which will automatically save your file before opening a new one or closing the application.  
+> Additionally, the activation state of the feature is permanently saved and will therefore stay activated or deactivated.  
+
+> [!IMPORTANT]
+> `Autosave on Close` is not available on newly created files. You need to save them manually first! 
+
 > [!WARNING]
 > The program will **not** automatically save the changes you did to the file on the disk.  
 > It only works on a copy stored in the temporary memory.  
-> Therefore, every change gets deleted after closing the program or when opening another file.  
-> It is therefore crucial, that you always manually save the file before closing the program or opening another file!
+> Therefore, every change gets deleted after closing the program or when opening another file and not having `Autosave on Close` enabled!  
+> It is therefore crucial, that you always manually save the file or use `Autosave on Close` before closing the program or opening another file!  
 
 > [!TIP]
 > If you have a file opened, that has been stored on the disk before, you can see the date and time when it has been saved the last time in the statusbar under `Saved`.  
@@ -344,4 +352,7 @@ The `Edit` button is focused in this example, while the `Duplicate` button is no
 > (e.g. focusing `Proceed` instead of `Abort` on an action)  
 
 # Change Language  
+*work in progress...*  
+
+# Deinstall Program  
 *work in progress...*  
