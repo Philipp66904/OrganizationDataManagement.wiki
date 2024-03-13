@@ -8,7 +8,7 @@
 Double click on `OrganizationDataMangement.exe` or execute `python main.py`, depending on your type of installation, to start the application the first time.  
 It will automatically open a new file so you can hop right in.  
 It should look something like this:  
-<img src="https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/ae6dd927-e0a3-4206-a2e0-288fc8e67c85" width="201" height="316" />
+![Screenshot Search Tab](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/cdf95eb9-0068-4624-a957-1a3b3b2f539e)
 
 # Example
 This example will run you through the steps to create a new person, address, and organization and how to connect them in the end.  
