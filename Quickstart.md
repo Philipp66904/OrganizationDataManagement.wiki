@@ -198,10 +198,8 @@ To see those results, we need to talk a bit more about the lower part of the scr
 
 > [!TIP]
 > The two buttons `Reload Results` and `Reset Search` at the bottom of the search parameters let you either reload the results according to your search parameters or reset all of the search parameters.  
-> The reload button might help if you're missing a specific result in the list.  
-> In very rare occasion it can happen, that a newly created entry doesn't show up in the search results.  
-> The `Reload Results` will help in these rare scenarios.  
-> Additionally, please create an issue so the bug can be investigated.  
+> The reload button might help if you're missing a specific result in the list or a result wasn't updated correctly.  
+> Please create an issue in this case, so the bug can be investigated.  
 
 ### Search Results
 On the lower part of the screen are the search results.  
