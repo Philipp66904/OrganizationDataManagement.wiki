@@ -1,2 +1,0 @@
-- [Translations](https://github.com/Philipp66904/OrganizationDataManagement/wiki/Scripts::Translations)  
-- [Executable](https://github.com/Philipp66904/OrganizationDataManagement/wiki/Scripts::Executable)  
