@@ -1,5 +1,5 @@
 > [!NOTE]
-> The Quickstart is supposed to give you the basic knowledge to understand and use the core functions of the program.  
+> The user guide is supposed to give you the basic knowledge to understand and use the core functions of the program.  
 > It is meant to be read from top to bottom, as it may require things explained earlier.  
 > If you want to, you can skip the `[Advanced]` topics as they are not required again later in the guide.  
 > Nevertheless, you will learn the full functionality by using the program.  
