@@ -1,3 +1,5 @@
-# [User Guide](https://github.com/Philipp66904/OrganizationDataManagement/wiki/User-Guide)
+# [User Guide](https://github.com/Philipp66904/OrganizationDataManagement/wiki/User-Guide)  
+Instructions meant for end users.  
 ***
-# [Documentation](https://github.com/Philipp66904/OrganizationDataManagement/wiki/Documentation)
+# [Documentation](https://github.com/Philipp66904/OrganizationDataManagement/wiki/Documentation)  
+Documentation intended for developers of the project.  
