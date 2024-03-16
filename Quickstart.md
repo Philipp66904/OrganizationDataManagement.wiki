@@ -370,3 +370,10 @@ You can now safely delete all the files related to the program.
 > [!TIP]
 > If you want to revert the decision, just open the program again.  
 > This will bring the modifications back, if not disabled by the user previously.  
+
+# Report a Bug  
+Use GitHub's `Issues` feature to create a bug report: [ODM::Issues](https://github.com/Philipp66904/OrganizationDataManagement/issues)  
+Include as many details as you can, so that the problem can be reproduced.  
+
+> [!IMPORTANT]
+> Never share your personal details like the database used or screenshots of your data!  
