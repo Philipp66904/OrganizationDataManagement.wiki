@@ -1,5 +1,8 @@
 **Welcome to the Documentation.**  
 
+> [!WARNING]
+> The documentation is still work in progress!  
+
 This information is intended for developers of the project or for people who are interested in the technical details behind the project.  
 
 # Project Structure  
