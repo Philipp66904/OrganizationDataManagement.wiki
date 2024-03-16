@@ -26,7 +26,7 @@ The programs layout is very simple:
 ODM is designed to be used as a floating, vertical window.  
 Anyhow, you can maximize the window, if you want to.  
 
-## Adding a person
+## Adding a Person
 Switch to the **Person** tab and click on `Add` at the bottom.  
 This will open a new window:  
 ![Screenshot Person Edit Dialog](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/48e21054-1e90-4b6f-adca-2579f23ed7a3)
@@ -350,7 +350,23 @@ The `Edit` button is focused in this example, while the `Duplicate` button is no
 > (e.g. focusing `Proceed` instead of `Abort` on an action)  
 
 # Change Language  
-*work in progress...*  
+Select `Settings` in the Menubar and click on `Change Language`.  
+By default, the language will be set to your operating system's language (`Follow System`).  
+If the system's language is not available for the program, the default `English Development (Fallback)` language is used.  
+It is named that way, because especially the error messages are more technically detailed and therefore harder to read for a regular user.  
+The menu let's you change the language to a specific, available language.  
 
-# Deinstall Program  
-*work in progress...*  
+![Screenshot Change Language Dialog](https://github.com/Philipp66904/OrganizationDataManagement/assets/62964107/3389c593-63b1-4f21-a198-3abb82c30f7b)
+
+> [!IMPORTANT]
+> The program has to be manually restarted for any language change to take effect.  
+
+# Uninstall Program  
+To prepare the uninstall process of the program, select `Prepare Program Uninstall` from the Menubar.  
+This will remove any changes made to the operating system, like the shortcut and registry entries in Windows.  
+After executing the uninstall function, the program will close itself.  
+You can now safely delete all the files related to the program.  
+
+> [!TIP]
+> If you want to revert the decision, just open the program again.  
+> This will bring the modifications back, if not disabled by the user previously.  
