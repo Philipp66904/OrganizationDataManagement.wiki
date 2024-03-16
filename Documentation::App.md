@@ -1,4 +1,0 @@
-- [main.py](https://github.com/Philipp66904/OrganizationDataManagement/wiki/App::main.py)  
-- [database.py](https://github.com/Philipp66904/OrganizationDataManagement/wiki/App::database.py)  
-- [settings.py](https://github.com/Philipp66904/OrganizationDataManagement/wiki/App::settings.py)  
-- [tablemodel.py](https://github.com/Philipp66904/OrganizationDataManagement/wiki/App::tablemodel.py)  
