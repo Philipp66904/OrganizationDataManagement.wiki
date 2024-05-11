@@ -327,7 +327,7 @@ The following keys can be used *(not a complete list of all actions)*:
 - `HOME` - Go to the top  
 - `END` - Go to the end  
 - `ESC` - Move focus out of table  
-- `LEFT Arrow` - move focus to the element on top of the table  
+- `LEFT Arrow` - move focus to the element above the table  
 - `RIGHT Arrow` - move focus to the element underneath the table  
 
 ## Focus
